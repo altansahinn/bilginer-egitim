@@ -1,0 +1,225 @@
+{
+ "kod": "O25",
+ "ad": "Atık ve çöp toplama: kesici atıklar ve enfeksiyon riski",
+ "bazDk": 15,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 723,
+ "yerTutucular": [
+  "FİRMA",
+  "İSG_SORUMLUSU"
+ ],
+ "slaytlar": [
+  {
+   "id": "cover",
+   "dosya": "cover.html",
+   "tip": "cover",
+   "sn": 16,
+   "cekirdek": true
+  },
+  {
+   "id": "k1",
+   "dosya": "k1.html",
+   "tip": "k1",
+   "sn": 30,
+   "cekirdek": true
+  },
+  {
+   "id": "hedef",
+   "dosya": "hedef.html",
+   "tip": "hedef",
+   "sn": 20,
+   "cekirdek": true
+  },
+  {
+   "id": "g0",
+   "dosya": "g0.html",
+   "tip": "icerik",
+   "sn": 26,
+   "cekirdek": false
+  },
+  {
+   "id": "g1",
+   "dosya": "g1.html",
+   "tip": "icerik",
+   "sn": 24,
+   "cekirdek": false
+  },
+  {
+   "id": "g2",
+   "dosya": "g2.html",
+   "tip": "icerik",
+   "sn": 23,
+   "cekirdek": false
+  },
+  {
+   "id": "g3",
+   "dosya": "g3.html",
+   "tip": "icerik",
+   "sn": 25,
+   "cekirdek": false
+  },
+  {
+   "id": "g4",
+   "dosya": "g4.html",
+   "tip": "icerik",
+   "sn": 22,
+   "cekirdek": false
+  },
+  {
+   "id": "g5",
+   "dosya": "g5.html",
+   "tip": "icerik",
+   "sn": 25,
+   "cekirdek": false
+  },
+  {
+   "id": "g6",
+   "dosya": "g6.html",
+   "tip": "icerik",
+   "sn": 23,
+   "cekirdek": false
+  },
+  {
+   "id": "g7",
+   "dosya": "g7.html",
+   "tip": "icerik",
+   "sn": 25,
+   "cekirdek": false
+  },
+  {
+   "id": "g8",
+   "dosya": "g8.html",
+   "tip": "icerik",
+   "sn": 24,
+   "cekirdek": false
+  },
+  {
+   "id": "g9",
+   "dosya": "g9.html",
+   "tip": "icerik",
+   "sn": 24,
+   "cekirdek": false
+  },
+  {
+   "id": "g10",
+   "dosya": "g10.html",
+   "tip": "icerik",
+   "sn": 23,
+   "cekirdek": false
+  },
+  {
+   "id": "g11",
+   "dosya": "g11.html",
+   "tip": "icerik",
+   "sn": 24,
+   "cekirdek": false
+  },
+  {
+   "id": "g12",
+   "dosya": "g12.html",
+   "tip": "icerik",
+   "sn": 21,
+   "cekirdek": false
+  },
+  {
+   "id": "senaryo",
+   "dosya": "senaryo.html",
+   "tip": "senaryo",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap",
+   "dosya": "senaryocevap.html",
+   "tip": "senaryocevap",
+   "sn": 20,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryo2",
+   "dosya": "senaryo2.html",
+   "tip": "senaryo",
+   "sn": 35,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap2",
+   "dosya": "senaryocevap2.html",
+   "tip": "senaryocevap",
+   "sn": 19,
+   "cekirdek": true
+  },
+  {
+   "id": "zincir",
+   "dosya": "zincir.html",
+   "tip": "zincir",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "zincircevap",
+   "dosya": "zincircevap.html",
+   "tip": "zincircevap",
+   "sn": 26,
+   "cekirdek": true
+  },
+  {
+   "id": "yd",
+   "dosya": "yd.html",
+   "tip": "yd",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "mq",
+   "dosya": "mq.html",
+   "tip": "mq",
+   "sn": 14,
+   "cekirdek": true
+  },
+  {
+   "id": "mq2",
+   "dosya": "mq2.html",
+   "tip": "mq",
+   "sn": 14,
+   "cekirdek": true
+  },
+  {
+   "id": "cep",
+   "dosya": "cep.html",
+   "tip": "cep",
+   "sn": 29,
+   "cekirdek": true
+  },
+  {
+   "id": "td",
+   "dosya": "td.html",
+   "tip": "td",
+   "sn": 13,
+   "cekirdek": true
+  },
+  {
+   "id": "tdcevap",
+   "dosya": "tdcevap.html",
+   "tip": "tdcevap",
+   "sn": 30,
+   "cekirdek": true
+  },
+  {
+   "id": "i0",
+   "dosya": "i0.html",
+   "tip": "i0",
+   "sn": 24,
+   "cekirdek": false
+  },
+  {
+   "id": "end",
+   "dosya": "end.html",
+   "tip": "end",
+   "sn": 16,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Emel"
+}

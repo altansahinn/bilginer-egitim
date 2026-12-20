@@ -1,0 +1,345 @@
+{
+ "kod": "O05",
+ "ad": "Mutfakta ve çay ocağında yanık, haşlanma ve sıcak yüzey",
+ "bazDk": 30,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 1856,
+ "yerTutucular": [
+  "FİRMA",
+  "İLKYARDIMCI_AD",
+  "İSG_SORUMLUSU"
+ ],
+ "slaytlar": [
+  {
+   "id": "cover",
+   "dosya": "cover.html",
+   "tip": "cover",
+   "sn": 19,
+   "cekirdek": true
+  },
+  {
+   "id": "k1",
+   "dosya": "k1.html",
+   "tip": "k1",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "hedef",
+   "dosya": "hedef.html",
+   "tip": "hedef",
+   "sn": 31,
+   "cekirdek": true
+  },
+  {
+   "id": "a0",
+   "dosya": "a0.html",
+   "tip": "icerik",
+   "sn": 42,
+   "cekirdek": false
+  },
+  {
+   "id": "a1",
+   "dosya": "a1.html",
+   "tip": "icerik",
+   "sn": 51,
+   "cekirdek": false
+  },
+  {
+   "id": "a2",
+   "dosya": "a2.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": false
+  },
+  {
+   "id": "a3",
+   "dosya": "a3.html",
+   "tip": "icerik",
+   "sn": 38,
+   "cekirdek": false
+  },
+  {
+   "id": "a4",
+   "dosya": "a4.html",
+   "tip": "icerik",
+   "sn": 50,
+   "cekirdek": false
+  },
+  {
+   "id": "h1",
+   "dosya": "h1.html",
+   "tip": "haber",
+   "sn": 41,
+   "cekirdek": false
+  },
+  {
+   "id": "b0",
+   "dosya": "b0.html",
+   "tip": "icerik",
+   "sn": 49,
+   "cekirdek": false
+  },
+  {
+   "id": "b1",
+   "dosya": "b1.html",
+   "tip": "icerik",
+   "sn": 46,
+   "cekirdek": false
+  },
+  {
+   "id": "b2",
+   "dosya": "b2.html",
+   "tip": "icerik",
+   "sn": 42,
+   "cekirdek": false
+  },
+  {
+   "id": "b3",
+   "dosya": "b3.html",
+   "tip": "icerik",
+   "sn": 37,
+   "cekirdek": false
+  },
+  {
+   "id": "b4",
+   "dosya": "b4.html",
+   "tip": "icerik",
+   "sn": 41,
+   "cekirdek": false
+  },
+  {
+   "id": "b5",
+   "dosya": "b5.html",
+   "tip": "icerik",
+   "sn": 43,
+   "cekirdek": false
+  },
+  {
+   "id": "b6",
+   "dosya": "b6.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": false
+  },
+  {
+   "id": "c0",
+   "dosya": "c0.html",
+   "tip": "icerik",
+   "sn": 46,
+   "cekirdek": false
+  },
+  {
+   "id": "c1",
+   "dosya": "c1.html",
+   "tip": "icerik",
+   "sn": 41,
+   "cekirdek": false
+  },
+  {
+   "id": "c2",
+   "dosya": "c2.html",
+   "tip": "icerik",
+   "sn": 46,
+   "cekirdek": false
+  },
+  {
+   "id": "c3",
+   "dosya": "c3.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": false
+  },
+  {
+   "id": "c4",
+   "dosya": "c4.html",
+   "tip": "icerik",
+   "sn": 38,
+   "cekirdek": false
+  },
+  {
+   "id": "c5",
+   "dosya": "c5.html",
+   "tip": "icerik",
+   "sn": 43,
+   "cekirdek": false
+  },
+  {
+   "id": "d0",
+   "dosya": "d0.html",
+   "tip": "icerik",
+   "sn": 45,
+   "cekirdek": false
+  },
+  {
+   "id": "d1",
+   "dosya": "d1.html",
+   "tip": "icerik",
+   "sn": 48,
+   "cekirdek": false
+  },
+  {
+   "id": "d2",
+   "dosya": "d2.html",
+   "tip": "icerik",
+   "sn": 43,
+   "cekirdek": false
+  },
+  {
+   "id": "d3",
+   "dosya": "d3.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": false
+  },
+  {
+   "id": "d4",
+   "dosya": "d4.html",
+   "tip": "icerik",
+   "sn": 47,
+   "cekirdek": false
+  },
+  {
+   "id": "e0",
+   "dosya": "e0.html",
+   "tip": "icerik",
+   "sn": 43,
+   "cekirdek": false
+  },
+  {
+   "id": "e1",
+   "dosya": "e1.html",
+   "tip": "icerik",
+   "sn": 41,
+   "cekirdek": false
+  },
+  {
+   "id": "f0",
+   "dosya": "f0.html",
+   "tip": "icerik",
+   "sn": 51,
+   "cekirdek": false
+  },
+  {
+   "id": "f1",
+   "dosya": "f1.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": false
+  },
+  {
+   "id": "f3",
+   "dosya": "f3.html",
+   "tip": "icerik",
+   "sn": 44,
+   "cekirdek": false
+  },
+  {
+   "id": "h2",
+   "dosya": "h2.html",
+   "tip": "haber",
+   "sn": 40,
+   "cekirdek": false
+  },
+  {
+   "id": "f2",
+   "dosya": "f2.html",
+   "tip": "icerik",
+   "sn": 43,
+   "cekirdek": false
+  },
+  {
+   "id": "zincir",
+   "dosya": "zincir.html",
+   "tip": "zincir",
+   "sn": 57,
+   "cekirdek": true
+  },
+  {
+   "id": "zincircevap",
+   "dosya": "zincircevap.html",
+   "tip": "zincircevap",
+   "sn": 42,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryo",
+   "dosya": "senaryo.html",
+   "tip": "senaryo",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap",
+   "dosya": "senaryocevap.html",
+   "tip": "senaryocevap",
+   "sn": 28,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryo2",
+   "dosya": "senaryo2.html",
+   "tip": "senaryo",
+   "sn": 38,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap2",
+   "dosya": "senaryocevap2.html",
+   "tip": "senaryocevap",
+   "sn": 28,
+   "cekirdek": true
+  },
+  {
+   "id": "yd",
+   "dosya": "yd.html",
+   "tip": "yd",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "mq",
+   "dosya": "mq.html",
+   "tip": "mq",
+   "sn": 14,
+   "cekirdek": true
+  },
+  {
+   "id": "mq2",
+   "dosya": "mq2.html",
+   "tip": "mq",
+   "sn": 13,
+   "cekirdek": true
+  },
+  {
+   "id": "cep",
+   "dosya": "cep.html",
+   "tip": "cep",
+   "sn": 42,
+   "cekirdek": true
+  },
+  {
+   "id": "td",
+   "dosya": "td.html",
+   "tip": "td",
+   "sn": 37,
+   "cekirdek": true
+  },
+  {
+   "id": "tdcevap",
+   "dosya": "tdcevap.html",
+   "tip": "tdcevap",
+   "sn": 46,
+   "cekirdek": true
+  },
+  {
+   "id": "end",
+   "dosya": "end.html",
+   "tip": "end",
+   "sn": 19,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Emel"
+}

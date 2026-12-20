@@ -1,0 +1,218 @@
+{
+ "kod": "O08",
+ "ad": "Gıda hijyeni, kişisel temizlik ve çapraz bulaşma",
+ "bazDk": 15,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 803,
+ "yerTutucular": [
+  "FİRMA",
+  "İSG_SORUMLUSU"
+ ],
+ "slaytlar": [
+  {
+   "id": "cover",
+   "dosya": "cover.html",
+   "tip": "cover",
+   "sn": 18,
+   "cekirdek": true
+  },
+  {
+   "id": "k1",
+   "dosya": "k1.html",
+   "tip": "k1",
+   "sn": 33,
+   "cekirdek": true
+  },
+  {
+   "id": "hedef",
+   "dosya": "hedef.html",
+   "tip": "hedef",
+   "sn": 25,
+   "cekirdek": true
+  },
+  {
+   "id": "g0",
+   "dosya": "g0.html",
+   "tip": "icerik",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "g1",
+   "dosya": "g1.html",
+   "tip": "icerik",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "g2",
+   "dosya": "g2.html",
+   "tip": "icerik",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "g3",
+   "dosya": "g3.html",
+   "tip": "icerik",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "g4",
+   "dosya": "g4.html",
+   "tip": "icerik",
+   "sn": 28,
+   "cekirdek": false
+  },
+  {
+   "id": "g5",
+   "dosya": "g5.html",
+   "tip": "icerik",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "g6",
+   "dosya": "g6.html",
+   "tip": "icerik",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "g7",
+   "dosya": "g7.html",
+   "tip": "icerik",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "g8",
+   "dosya": "g8.html",
+   "tip": "icerik",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "g9",
+   "dosya": "g9.html",
+   "tip": "icerik",
+   "sn": 27,
+   "cekirdek": false
+  },
+  {
+   "id": "g10",
+   "dosya": "g10.html",
+   "tip": "icerik",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "g11",
+   "dosya": "g11.html",
+   "tip": "icerik",
+   "sn": 27,
+   "cekirdek": false
+  },
+  {
+   "id": "senaryo",
+   "dosya": "senaryo.html",
+   "tip": "senaryo",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap",
+   "dosya": "senaryocevap.html",
+   "tip": "senaryocevap",
+   "sn": 22,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryo2",
+   "dosya": "senaryo2.html",
+   "tip": "senaryo",
+   "sn": 35,
+   "cekirdek": true
+  },
+  {
+   "id": "senaryocevap2",
+   "dosya": "senaryocevap2.html",
+   "tip": "senaryocevap",
+   "sn": 22,
+   "cekirdek": true
+  },
+  {
+   "id": "zincir",
+   "dosya": "zincir.html",
+   "tip": "zincir",
+   "sn": 44,
+   "cekirdek": true
+  },
+  {
+   "id": "zincircevap",
+   "dosya": "zincircevap.html",
+   "tip": "zincircevap",
+   "sn": 32,
+   "cekirdek": true
+  },
+  {
+   "id": "yd",
+   "dosya": "yd.html",
+   "tip": "yd",
+   "sn": 29,
+   "cekirdek": false
+  },
+  {
+   "id": "mq",
+   "dosya": "mq.html",
+   "tip": "mq",
+   "sn": 17,
+   "cekirdek": true
+  },
+  {
+   "id": "mq2",
+   "dosya": "mq2.html",
+   "tip": "mq",
+   "sn": 14,
+   "cekirdek": true
+  },
+  {
+   "id": "cep",
+   "dosya": "cep.html",
+   "tip": "cep",
+   "sn": 18,
+   "cekirdek": true
+  },
+  {
+   "id": "td",
+   "dosya": "td.html",
+   "tip": "td",
+   "sn": 17,
+   "cekirdek": true
+  },
+  {
+   "id": "tdcevap",
+   "dosya": "tdcevap.html",
+   "tip": "tdcevap",
+   "sn": 43,
+   "cekirdek": true
+  },
+  {
+   "id": "i0",
+   "dosya": "i0.html",
+   "tip": "icerik",
+   "sn": 30,
+   "cekirdek": false
+  },
+  {
+   "id": "end",
+   "dosya": "end.html",
+   "tip": "end",
+   "sn": 18,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Emel"
+}
