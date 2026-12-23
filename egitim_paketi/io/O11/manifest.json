@@ -4,7 +4,7 @@
  "bazDk": 30,
  "egitici": "İGU",
  "baslik": 4,
- "slaytToplamSn": 1541,
+ "slaytToplamSn": 1588,
  "yerTutucular": [
   "FİRMA",
   "İSG_SORUMLUSU"
@@ -35,7 +35,7 @@
    "id": "t_nedir",
    "dosya": "t_nedir.html",
    "tip": "icerik",
-   "sn": 37,
+   "sn": 39,
    "cekirdek": false
   },
   {
@@ -49,7 +49,7 @@
    "id": "t_amac",
    "dosya": "t_amac.html",
    "tip": "icerik",
-   "sn": 33,
+   "sn": 36,
    "cekirdek": false
   },
   {
@@ -63,7 +63,7 @@
    "id": "tl0",
    "dosya": "tl0.html",
    "tip": "icerik",
-   "sn": 32,
+   "sn": 34,
    "cekirdek": false
   },
   {
@@ -130,6 +130,13 @@
    "cekirdek": true
   },
   {
+   "id": "b2",
+   "dosya": "b2.html",
+   "tip": "icerik",
+   "sn": 33,
+   "cekirdek": false
+  },
+  {
    "id": "r2",
    "dosya": "r2.html",
    "tip": "icerik",
@@ -189,7 +196,7 @@
    "id": "d1",
    "dosya": "d1.html",
    "tip": "icerik",
-   "sn": 34,
+   "sn": 36,
    "cekirdek": false
   },
   {
@@ -203,7 +210,7 @@
    "id": "e2",
    "dosya": "e2.html",
    "tip": "icerik",
-   "sn": 33,
+   "sn": 38,
    "cekirdek": false
   },
   {
