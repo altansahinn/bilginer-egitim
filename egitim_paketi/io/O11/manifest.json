@@ -4,7 +4,7 @@
  "bazDk": 30,
  "egitici": "İGU",
  "baslik": 4,
- "slaytToplamSn": 1592,
+ "slaytToplamSn": 1538,
  "yerTutucular": [
   "FİRMA",
   "İSG_SORUMLUSU"
@@ -60,52 +60,24 @@
    "cekirdek": false
   },
   {
-   "id": "tl0",
-   "dosya": "tl0.html",
-   "tip": "icerik",
-   "sn": 36,
-   "cekirdek": false
-  },
-  {
    "id": "tl1",
    "dosya": "tl1.html",
    "tip": "icerik",
-   "sn": 46,
+   "sn": 75,
    "cekirdek": true
   },
   {
    "id": "tl2",
    "dosya": "tl2.html",
    "tip": "icerik",
-   "sn": 31,
+   "sn": 64,
    "cekirdek": true
   },
   {
    "id": "tl3",
    "dosya": "tl3.html",
    "tip": "icerik",
-   "sn": 39,
-   "cekirdek": true
-  },
-  {
-   "id": "tl4",
-   "dosya": "tl4.html",
-   "tip": "icerik",
-   "sn": 32,
-   "cekirdek": true
-  },
-  {
-   "id": "tl5",
-   "dosya": "tl5.html",
-   "tip": "icerik",
-   "sn": 36,
-   "cekirdek": true
-  },
-  {
-   "id": "tl6",
-   "dosya": "tl6.html",
-   "tip": "icerik",
-   "sn": 38,
+   "sn": 65,
    "cekirdek": true
   },
   {
@@ -113,7 +85,7 @@
    "dosya": "v_kullanim.html",
    "tip": "icerik",
    "sn": 85,
-   "cekirdek": true
+   "cekirdek": false
   },
   {
    "id": "r0",
@@ -127,7 +99,7 @@
    "dosya": "r1.html",
    "tip": "icerik",
    "sn": 67,
-   "cekirdek": true
+   "cekirdek": false
   },
   {
    "id": "b2",
@@ -141,14 +113,14 @@
    "dosya": "r2.html",
    "tip": "icerik",
    "sn": 63,
-   "cekirdek": true
+   "cekirdek": false
   },
   {
    "id": "r3",
    "dosya": "r3.html",
    "tip": "icerik",
    "sn": 64,
-   "cekirdek": true
+   "cekirdek": false
   },
   {
    "id": "m_hiyerarsi",
