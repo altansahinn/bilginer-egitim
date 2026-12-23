@@ -4,7 +4,7 @@
  "bazDk": 30,
  "egitici": "İGU",
  "baslik": 4,
- "slaytToplamSn": 1664,
+ "slaytToplamSn": 1541,
  "yerTutucular": [
   "FİRMA",
   "İSG_SORUMLUSU"
@@ -14,210 +14,217 @@
    "id": "cover",
    "dosya": "cover.html",
    "tip": "cover",
-   "sn": 22,
+   "sn": 18,
    "cekirdek": true
   },
   {
    "id": "k1",
    "dosya": "k1.html",
    "tip": "k1",
-   "sn": 40,
+   "sn": 34,
    "cekirdek": true
   },
   {
    "id": "hedef",
    "dosya": "hedef.html",
    "tip": "hedef",
-   "sn": 28,
+   "sn": 26,
    "cekirdek": true
+  },
+  {
+   "id": "t_nedir",
+   "dosya": "t_nedir.html",
+   "tip": "icerik",
+   "sn": 37,
+   "cekirdek": false
+  },
+  {
+   "id": "t_parca",
+   "dosya": "t_parca.html",
+   "tip": "icerik",
+   "sn": 20,
+   "cekirdek": false
+  },
+  {
+   "id": "t_amac",
+   "dosya": "t_amac.html",
+   "tip": "icerik",
+   "sn": 33,
+   "cekirdek": false
   },
   {
    "id": "a0",
    "dosya": "a0.html",
    "tip": "icerik",
-   "sn": 44,
-   "cekirdek": false
-  },
-  {
-   "id": "a1",
-   "dosya": "a1.html",
-   "tip": "icerik",
    "sn": 46,
    "cekirdek": false
   },
   {
-   "id": "a2",
-   "dosya": "a2.html",
+   "id": "tl0",
+   "dosya": "tl0.html",
    "tip": "icerik",
-   "sn": 42,
+   "sn": 32,
    "cekirdek": false
   },
   {
-   "id": "a3",
-   "dosya": "a3.html",
+   "id": "tl1",
+   "dosya": "tl1.html",
    "tip": "icerik",
-   "sn": 40,
+   "sn": 44,
+   "cekirdek": true
+  },
+  {
+   "id": "tl2",
+   "dosya": "tl2.html",
+   "tip": "icerik",
+   "sn": 32,
+   "cekirdek": true
+  },
+  {
+   "id": "tl3",
+   "dosya": "tl3.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "tl4",
+   "dosya": "tl4.html",
+   "tip": "icerik",
+   "sn": 36,
+   "cekirdek": true
+  },
+  {
+   "id": "tl5",
+   "dosya": "tl5.html",
+   "tip": "icerik",
+   "sn": 36,
+   "cekirdek": true
+  },
+  {
+   "id": "tl6",
+   "dosya": "tl6.html",
+   "tip": "icerik",
+   "sn": 39,
+   "cekirdek": true
+  },
+  {
+   "id": "v_kullanim",
+   "dosya": "v_kullanim.html",
+   "tip": "icerik",
+   "sn": 85,
+   "cekirdek": true
+  },
+  {
+   "id": "r0",
+   "dosya": "r0.html",
+   "tip": "icerik",
+   "sn": 41,
    "cekirdek": false
+  },
+  {
+   "id": "r1",
+   "dosya": "r1.html",
+   "tip": "icerik",
+   "sn": 50,
+   "cekirdek": true
+  },
+  {
+   "id": "r2",
+   "dosya": "r2.html",
+   "tip": "icerik",
+   "sn": 51,
+   "cekirdek": true
+  },
+  {
+   "id": "r3",
+   "dosya": "r3.html",
+   "tip": "icerik",
+   "sn": 48,
+   "cekirdek": true
   },
   {
    "id": "m_hiyerarsi",
    "dosya": "m_hiyerarsi.html",
    "tip": "icerik",
-   "sn": 50,
-   "cekirdek": false
-  },
-  {
-   "id": "b0",
-   "dosya": "b0.html",
-   "tip": "icerik",
-   "sn": 42,
-   "cekirdek": false
-  },
-  {
-   "id": "b1",
-   "dosya": "b1.html",
-   "tip": "icerik",
-   "sn": 50,
-   "cekirdek": false
-  },
-  {
-   "id": "b2",
-   "dosya": "b2.html",
-   "tip": "icerik",
-   "sn": 46,
-   "cekirdek": false
-  },
-  {
-   "id": "b3",
-   "dosya": "b3.html",
-   "tip": "icerik",
-   "sn": 46,
-   "cekirdek": false
-  },
-  {
-   "id": "b4",
-   "dosya": "b4.html",
-   "tip": "icerik",
-   "sn": 38,
-   "cekirdek": false
-  },
-  {
-   "id": "c0",
-   "dosya": "c0.html",
-   "tip": "icerik",
-   "sn": 46,
-   "cekirdek": false
-  },
-  {
-   "id": "c1",
-   "dosya": "c1.html",
-   "tip": "icerik",
-   "sn": 44,
+   "sn": 49,
    "cekirdek": false
   },
   {
    "id": "c2_y",
    "dosya": "c2_y.html",
    "tip": "icerik",
-   "sn": 34,
-   "cekirdek": false
-  },
-  {
-   "id": "c3",
-   "dosya": "c3.html",
-   "tip": "icerik",
-   "sn": 44,
-   "cekirdek": false
-  },
-  {
-   "id": "c4",
-   "dosya": "c4.html",
-   "tip": "icerik",
-   "sn": 42,
-   "cekirdek": false
-  },
-  {
-   "id": "c5",
-   "dosya": "c5.html",
-   "tip": "icerik",
-   "sn": 44,
-   "cekirdek": false
-  },
-  {
-   "id": "c5_y",
-   "dosya": "c5_y.html",
-   "tip": "icerik",
-   "sn": 34,
-   "cekirdek": false
-  },
-  {
-   "id": "c6",
-   "dosya": "c6.html",
-   "tip": "icerik",
-   "sn": 42,
-   "cekirdek": false
-  },
-  {
-   "id": "d0",
-   "dosya": "d0.html",
-   "tip": "icerik",
-   "sn": 52,
-   "cekirdek": false
-  },
-  {
-   "id": "d1",
-   "dosya": "d1.html",
-   "tip": "icerik",
-   "sn": 46,
-   "cekirdek": false
-  },
-  {
-   "id": "d2",
-   "dosya": "d2.html",
-   "tip": "icerik",
-   "sn": 40,
-   "cekirdek": false
-  },
-  {
-   "id": "e0",
-   "dosya": "e0.html",
-   "tip": "icerik",
-   "sn": 44,
-   "cekirdek": false
-  },
-  {
-   "id": "e1",
-   "dosya": "e1.html",
-   "tip": "icerik",
-   "sn": 46,
-   "cekirdek": false
-  },
-  {
-   "id": "e2",
-   "dosya": "e2.html",
-   "tip": "icerik",
-   "sn": 44,
+   "sn": 22,
    "cekirdek": false
   },
   {
    "id": "f0_y",
    "dosya": "f0_y.html",
    "tip": "icerik",
+   "sn": 22,
+   "cekirdek": false
+  },
+  {
+   "id": "c5_y",
+   "dosya": "c5_y.html",
+   "tip": "icerik",
+   "sn": 22,
+   "cekirdek": false
+  },
+  {
+   "id": "f3_y",
+   "dosya": "f3_y.html",
+   "tip": "icerik",
+   "sn": 21,
+   "cekirdek": false
+  },
+  {
+   "id": "d0",
+   "dosya": "d0.html",
+   "tip": "icerik",
+   "sn": 45,
+   "cekirdek": false
+  },
+  {
+   "id": "d1",
+   "dosya": "d1.html",
+   "tip": "icerik",
    "sn": 34,
+   "cekirdek": false
+  },
+  {
+   "id": "e1",
+   "dosya": "e1.html",
+   "tip": "icerik",
+   "sn": 33,
+   "cekirdek": false
+  },
+  {
+   "id": "e2",
+   "dosya": "e2.html",
+   "tip": "icerik",
+   "sn": 33,
+   "cekirdek": false
+  },
+  {
+   "id": "b4",
+   "dosya": "b4.html",
+   "tip": "icerik",
+   "sn": 32,
    "cekirdek": false
   },
   {
    "id": "f1",
    "dosya": "f1.html",
    "tip": "icerik",
-   "sn": 40,
+   "sn": 39,
    "cekirdek": false
   },
   {
    "id": "f2",
    "dosya": "f2.html",
    "tip": "icerik",
-   "sn": 40,
+   "sn": 30,
    "cekirdek": false
   },
   {
@@ -266,7 +273,7 @@
    "id": "yd",
    "dosya": "yd.html",
    "tip": "yd",
-   "sn": 32,
+   "sn": 30,
    "cekirdek": false
   },
   {
