@@ -1,0 +1,19 @@
+{
+ "kod": "VK2",
+ "ad": "Kaynak işlerinde güvenlik 2: Oksijen-asetilen (video)",
+ "bazDk": 15,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 901,
+ "yerTutucular": [],
+ "slaytlar": [
+  {
+   "id": "video",
+   "dosya": "video.html",
+   "tip": "icerik",
+   "sn": 901,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Ahmet"
+}

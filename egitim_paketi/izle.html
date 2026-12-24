@@ -30,6 +30,7 @@ js(TABAN+"/"+V+"/paket.json").then(function(P){
     K.className="l";K.innerHTML='<h1>Eğitim izleme</h1><p style="color:#CBD5E1;font-size:14px">İzlemek istediğiniz konuyu seçin.</p>'+P.konular.map(function(k,i){var bb=+k.baslik,ab=i&&+P.konular[i-1].baslik;return(bb!==ab?'<h2 style="font-size:16px;margin:20px 0 4px;color:#93C5FD">'+({1:"Genel konular",2:"Sağlık konuları",3:"Teknik konular",4:"İşe özgü riskler"}[bb]||"")+'</h2>':'')+'<a href="?v='+encodeURIComponent(V)+'&k='+encodeURIComponent(k.kod)+'">'+e(k.kod)+' · '+e(k.ad)+'</a>'}).join("");return;
   }
   var kn=P.konular.filter(function(x){return x.kod===KOD})[0];if(!kn)return hata("Konu bulunamadı: "+KOD);
+  if(kn.video){S={kn:kn,L:[{id:"video"}],i:0,onb:{},sesj:null,surum:surum,sl:sl};cizIskele();vidCiz();return}
   return js(TABAN+"/"+(kn.dizin||V)+"/"+encodeURIComponent(kn.klasor)+"/manifest.json").then(function(M){
     var L=(M.slaytlar||[]).filter(function(x){return x.tip!=="mq"});if(!L.length)return hata("Bu konuda gösterilecek slayt yok.");
     S={kn:kn,L:L,i:0,onb:{},sesj:null,surum:surum,sl:sl};
@@ -37,6 +38,11 @@ js(TABAN+"/"+V+"/paket.json").then(function(P){
     return sj.then(function(j){S.sesj=j;if(!j)ses=false;cizIskele();git(0)});
   });
 }).catch(function(x){hata("Eğitim yüklenemedi: "+x.message)});
+function vidCiz(){
+  var d=TABAN+"/"+(S.kn.dizin||V)+"/"+encodeURIComponent(S.kn.klasor)+"/";
+  ["bg","bn","bi"].forEach(function(x){document.getElementById(x).style.display="none"});
+  document.getElementById("sh").innerHTML='<video controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;background:#0F172A" poster="'+e(d)+'kapak.jpg" src="'+e(d+S.kn.video)+'"><track kind="subtitles" srclang="tr" label="Türkçe" src="'+e(d)+'altyazi.vtt"></video>';
+}
 function cizIskele(){
   document.title=S.kn.kod+" · "+S.kn.ad;
   K.style.display="contents";
@@ -46,7 +52,7 @@ function cizIskele(){
   document.getElementById("bg").onclick=function(){git(S.i-1)};document.getElementById("bi").onclick=function(){git(S.i+1)};
   document.getElementById("bt").onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen()};
   var b=document.getElementById("bs");if(b)b.onclick=function(){ses=!ses;if(ses)cal();else if(au)au.pause();dugme()};
-  document.addEventListener("keydown",function(ev){if(ev.key==="ArrowRight"||ev.key==="PageDown"){git(S.i+1);ev.preventDefault()}else if(ev.key==="ArrowLeft"||ev.key==="PageUp"){git(S.i-1);ev.preventDefault()}});
+  document.addEventListener("keydown",function(ev){if(S.kn.video)return;if(ev.key==="ArrowRight"||ev.key==="PageDown"){git(S.i+1);ev.preventDefault()}else if(ev.key==="ArrowLeft"||ev.key==="PageUp"){git(S.i-1);ev.preventDefault()}});
 }
 var WA="905367205779";
 function wal(){var w=document.getElementById("fw"),o=document.getElementById("fo");if(!w||!o)return;var k=S?S.kn.kod+" · "+S.kn.ad+", slayt "+(S.i+1)+"/"+S.L.length:"";

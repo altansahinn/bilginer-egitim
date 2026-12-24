@@ -682,6 +682,58 @@
    "slaytSayisi": 25,
    "slaytToplamSn": 870,
    "anlatici": "Ahmet"
+  },
+  {
+   "kod": "4yc",
+   "klasor": "VST",
+   "dizin": "io",
+   "ad": "Elde spiral taşlama ve kesme (video)",
+   "bazDk": 20,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 1,
+   "slaytToplamSn": 1201,
+   "anlatici": "Ahmet",
+   "video": "video.mp4"
+  },
+  {
+   "kod": "4yd",
+   "klasor": "VK1",
+   "dizin": "io",
+   "ad": "Kaynak işlerinde güvenlik 1: Kaynakçının temel eğitimi (video)",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 1,
+   "slaytToplamSn": 901,
+   "anlatici": "Ahmet",
+   "video": "video.mp4"
+  },
+  {
+   "kod": "4ye",
+   "klasor": "VK2",
+   "dizin": "io",
+   "ad": "Kaynak işlerinde güvenlik 2: Oksijen-asetilen (video)",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 1,
+   "slaytToplamSn": 901,
+   "anlatici": "Ahmet",
+   "video": "video.mp4"
+  },
+  {
+   "kod": "4yf",
+   "klasor": "VK3",
+   "dizin": "io",
+   "ad": "Kaynak işlerinde güvenlik 3: Gazaltı, argon ve kapalı alan (video)",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 1,
+   "slaytToplamSn": 901,
+   "anlatici": "Ahmet",
+   "video": "video.mp4"
   }
  ]
 }
