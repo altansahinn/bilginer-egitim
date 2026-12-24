@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Özel eğitim</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{font:17px/1.45 system-ui,Arial,sans-serif;background:#0F172A;color:#E2E8F0}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 16px;background:#E5E7EB;color:#0F172A;cursor:pointer}button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,.cb:focus-visible{outline:3px solid #FACC15;outline-offset:2px}
+.p{background:#2563EB;color:#fff}.w{max-width:1100px;margin:0 auto;padding:12px}.dar{max-width:620px;margin:0 auto;padding:20px 14px}
+.dn{background:#FACC15;color:#1C1917;text-align:center;font-weight:700;font-size:14px;padding:6px 10px}
+h1{font-size:24px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:0 0 10px}.k{color:#94A3B8;font-size:15px}
+.kt{background:#fff;color:#0F172A;border-radius:16px;padding:18px;margin:14px 0}.kt .k{color:#475569}
+input{font:inherit;width:100%;padding:12px;border:1px solid #94A3B8;border-radius:10px;margin:6px 0 12px}
+.sec{display:block;width:100%;text-align:left;margin:10px 0;background:#F1F5F9;font-weight:600}.sec.d{background:#DCFCE7;box-shadow:inset 0 0 0 2px #16A34A}.sec.y{background:#FEE2E2;box-shadow:inset 0 0 0 2px #DC2626}
+#kutu{position:relative;background:#000;border-radius:12px;overflow:hidden}#v{display:block;width:100%;aspect-ratio:16/9;background:#12284C}
+#orta{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;font-size:34px;padding:0;background:rgba(255,255,255,.92)}
+#alt{min-height:3.1em;padding:8px 4px;text-align:center;font-size:18px;color:#F8FAFC}
+.cb{height:28px;display:flex;align-items:center;cursor:pointer;touch-action:none;border-radius:8px}.cz{position:relative;width:100%;height:10px;border-radius:6px;background:#334155}.cz i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}.cz .iz{background:#64748B}.cz .si{background:#3B82F6}.cz b{position:absolute;top:-3px;width:4px;height:16px;margin-left:-2px;background:#FACC15;border-radius:2px}
+.dg{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}.dg .s{flex:1;min-width:110px;font-variant-numeric:tabular-nums;font-size:15px;color:#CBD5E1}
+.bl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:12px 0}.bl button{text-align:left;font-size:15px;font-weight:600;background:#1E293B;color:#E2E8F0;padding:11px 12px}.bl button.et{box-shadow:inset 0 0 0 2px #3B82F6}
+#ms{color:#FDE68A;font-size:15px;min-height:1.4em}
+#so{position:fixed;inset:0;background:rgba(2,6,23,.88);display:none;overflow:auto;padding:14px;z-index:5}#so .kt{max-width:620px;margin:4vh auto}
+#kutu:fullscreen{display:flex;align-items:center}.tb td{padding:7px 0;border-bottom:1px solid #E2E8F0;vertical-align:top}.tb{width:100%;border-collapse:collapse}.tb td:last-child{text-align:right;font-weight:700}
+@media print{body{background:#fff}.yz{display:none}.kt{padding:0}}
+</style></head><body>
+<div class="dn yz">DENEME SÜRÜMÜ · kayıt tutulmaz, hiçbir bilgi gönderilmez</div><div id="k"></div><div id="so" role="dialog" aria-modal="true"></div>
+<script>
+(function(){"use strict";
+var T=new URLSearchParams(location.search).get("taban")||"https://altansahinn.github.io/bilginer-egitim/egitim_paketi/io/VST/";
+var EG={kod:"spiral",ad:"Elde spiral taşlama ve kesme",sure:1201,gecme:70,
+ bolum:[[0,"Giriş"],[73.6,"1. Makine ve diskler"],[207.4,"2. Tehlikeler"],[390.4,"3. Disk ve makine kontrolü"],[568.6,"4. Çalışma alanı ve donanım"],[721.4,"5. Taşlama ve kesme"],[964.4,"6. Acil durum ve tekrar"]],
+ ara:[
+ {t:207.2,s:"Bu makineye hangi disk takılmaz?",c:["Flap (zımpara) disk","Testere dişli disk","Elmas disk"],d:1,a:"Testere dişli diskte geri tepme riski çok yüksektir."},
+ {t:390.2,s:"Boş görünen bir varili kesmen istendi. Ne yaparsın?",c:["Boşsa hemen keserim","İçine su döküp keserim","Yetkili kişi temizleyip onaylamadan kesmem"],d:2,a:"İçinde kalan buhar patlayabilir. Yetkili onayı olmadan kesilmez."},
+ {t:568.4,s:"Disk yere düştü ama sağlam görünüyor. Ne yaparsın?",c:["Kullanmam, kırıp atarım","Hafif işlerde kullanırım","Yavaşça deneyip devam ederim"],d:0,a:"Düşmüş ya da ıslanmış disk kullanılmaz. Kırıp at ki başkası takmasın."},
+ {t:721.2,s:"Kesme yaparken yüzünü nasıl korursun?",c:["Yalnız yüz siperi yeter","Koruyucu gözlük ve yüz siperi birlikte","Numaralı gözlüğüm yeter"],d:1,a:"Çapak siperin altından girebilir. İkisi birlikte takılır."},
+ {t:964.2,s:"Disk yarığın içinde sıkıştı. İlk işin ne?",c:["Makineyi hızla geri çekmek","Diski sağa sola çevirmek","Anahtarı bırakmak ve makineyi sabit tutmak"],d:2,a:"Disk dönerken çekersen geri teper. Önce anahtarı bırak, tam durmasını bekle."}],
+ son:[
+ {s:"Makinenin devri 11.000. Takacağın diskte yazan en yüksek devir nasıl olmalı?",c:["11.000 ya da daha yüksek","6.600 olsa yeter","Fark etmez"],d:0,a:"Diskin en yüksek devri, makinenin devrinden düşük olamaz."},
+ {s:"Muhafaza takılıyken disk dar yere sığmıyor. Ne yaparsın?",c:["Muhafazayı söküp dikkatli keserim","Büyük disk takarım","Başka yöntem ya da uygun makine isterim"],d:2,a:"Yöntem değişir, koruma değişmez. Muhafaza sökülmez."},
+ {s:"Disk değiştirmeden önce ilk iş nedir?",c:["Yalnız anahtarı kapatmak","Fişi çekmek ya da aküyü çıkarmak","Mil kilidine basmak"],d:1,a:"Yalnız anahtarı kapatmak yetmez, enerji kesilir."},
+ {s:"Kesme diskiyle yandan taşlama yapılır mı?",c:["Hayır, ince disk parçalanabilir","Evet, hafif bastırarak","Evet, yüz siperi varsa"],d:0,a:"İnce disk yandan gelen kuvvete dayanmaz."},
+ {s:"Makineyi nasıl tutarsın?",c:["Tek elle, öbür elimle parçayı tutarım","İki elle, gövdem disk hattının dışında","İki elle, gövdem diskin tam arkasında"],d:1,a:"İki el makinede, parça mengenede, gövde disk hattının dışında olur."},
+ {s:"Taşlama ve kesmede yanıcı maddeler ne kadar uzakta olmalı?",c:["En az 2 metre","En az 5 metre","En az 10 metre"],d:2,a:"Kıvılcım on metre öteye sıçrayabilir."},
+ {s:"Yeni disk taktın. İşe başlamadan önce ne yaparsın?",c:["Hemen kesmeye başlarım","Güvenli yöne tutup bir dakika boşta çalıştırırım","Diski parçaya bastırıp denerim"],d:1,a:"Muhafaza takılıyken bir dakika boşta çalıştırılır. Titreme ya da ses varsa kapatılır."},
+ {s:"Gözüne çapak kaçtı. Ne yaparsın?",c:["Ovuştururum","Parçayı kendim çıkarırım","Ovmam, temiz örtüyle kapatır, sağlık kuruluşuna giderim"],d:2,a:"Ovuşturmak zararı büyütür. Ağrı azalsa bile göz muayene edilir."}]};
+var K=document.getElementById("k"),SO=document.getElementById("so"),AN="ozel_deneme_"+EG.kod,V=null,ALT=[],altAcik=true,egitici=false,son=0,D;
+function bos(){return{ad:"",max:0,izlenen:0,ara:{},bas:0}}
+function oku(){try{return Object.assign(bos(),JSON.parse(localStorage.getItem(AN)||"{}"))}catch(e){return bos()}}
+function yaz(){if(egitici)return;try{localStorage.setItem(AN,JSON.stringify(D))}catch(e){}}
+function E(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function mm(s){s=Math.floor(s||0);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function g(i){return document.getElementById(i)}
+D=oku();giris();
+fetch(T+"altyazi.vtt").then(function(r){return r.ok?r.text():""}).then(function(t){var z=function(x){var p=x.split(":");return +p[0]*3600+ +p[1]*60+ +p[2]};t.replace(/([\d:.]+) --> ([\d:.]+)\r?\n([^\r\n]+)/g,function(_,a,b,c){ALT.push([z(a),z(b),c])})}).catch(function(){});
+function giris(){
+ var dv=D.max>5;
+ K.className="dar";K.innerHTML='<h1>'+E(EG.ad)+'</h1><p class="k">Özel eğitim · 20 dakikalık video, 5 ara soru ve '+EG.son.length+' soruluk kısa test. Geçme notu '+EG.gecme+'.</p>'+
+ '<div class="kt"><h2>Çalışan olarak dene</h2><label for="ad">Ad soyad</label><input id="ad" maxlength="60" autocomplete="off" value="'+E(D.ad)+'" placeholder="Örnek: Ali Deneme"><button class="p" id="b1">'+(dv?"Kaldığım yerden devam et ("+mm(D.max)+")":"Eğitime başla")+'</button> '+(dv?'<button id="b0">Baştan başla</button>':'')+'<p class="k">İzlemediğin yere atlayamazsın, geri sarabilirsin. Ekrandan ayrılınca video durur.</p></div>'+
+ '<div class="kt"><h2>Eğitici olarak dene</h2><p class="k">İşyerinde siz anlatırken: istediğiniz bölüme geçersiniz, sorular ekranda tartışmak için açılır.</p><button id="b2">Sunumu aç</button></div>';
+ function al(){D.ad=g("ad").value.trim()||"Ali Deneme"}
+ g("b1").onclick=function(){al();egitici=false;if(!D.bas)D.bas=Date.now();yaz();if(D.max>=EG.sure-2)test();else oynat(D.max)};
+ if(dv)g("b0").onclick=function(){al();var a=D.ad;D=bos();D.ad=a;D.bas=Date.now();egitici=false;yaz();oynat(0)};
+ g("b2").onclick=function(){egitici=true;oynat(0)};
+}
+function sinir(){return egitici?EG.sure:D.max}
+function oynat(t0){
+ K.className="w";K.innerHTML='<div class="dg"><b style="flex:1;min-width:180px">'+E(EG.ad)+(egitici?' · eğitici':'')+'</b><button id="cik">Çık</button></div>'+
+ '<div id="kutu"><video id="v" playsinline webkit-playsinline preload="auto" disablepictureinpicture poster="'+E(T)+'kapak.jpg" src="'+E(T)+'video.mp4"></video><button id="orta" aria-label="Oynat">▶</button></div><div id="alt" aria-live="off"></div>'+
+ '<div class="cb" id="cb" role="slider" tabindex="0" aria-label="Video konumu" aria-valuemin="0" aria-valuemax="'+EG.sure+'"><div class="cz"><i class="iz" id="iz"></i><i class="si" id="si"></i>'+EG.ara.map(function(a){return'<b style="left:'+(a.t/EG.sure*100)+'%"></b>'}).join("")+'</div></div>'+
+ '<div class="dg"><button id="gr">⏪ 10 sn</button><button id="oy" class="p">▶ Oynat</button><button id="il">10 sn ⏩</button><span class="s" id="sa"></span><button id="ay">Altyazı: açık</button><button id="te">⛶</button></div><div id="ms" role="status"></div>'+
+ '<div class="bl">'+EG.bolum.map(function(b,i){return'<button data-b="'+i+'"></button>'}).join("")+'</div>';
+ V=g("v");son=t0;
+ V.addEventListener("loadedmetadata",function(){if(t0>0)V.currentTime=t0},{once:true});
+ var tg=function(){if(V.paused)V.play().catch(function(){ms("Video başlatılamadı. Bir daha dokunun.")});else V.pause()};
+ g("orta").onclick=g("oy").onclick=tg;V.onclick=tg;
+ g("gr").onclick=function(){git(V.currentTime-10)};g("il").onclick=function(){git(V.currentTime+10)};
+ g("cik").onclick=function(){V.pause();yaz();V=null;D=oku();if(document.fullscreenElement)document.exitFullscreen();giris()};
+ g("ay").onclick=function(){altAcik=!altAcik;this.textContent="Altyazı: "+(altAcik?"açık":"kapalı");altYaz()};
+ g("te").onclick=function(){var k=g("kutu");if(document.fullscreenElement)document.exitFullscreen();else if(k.requestFullscreen)k.requestFullscreen().catch(function(){});else ms("Telefonu yan çevirin, video büyür.")};
+ K.querySelectorAll("[data-b]").forEach(function(b){b.onclick=function(){git(EG.bolum[+b.dataset.b][0]+.3)}});
+ var cb=g("cb"),ck=function(e){var r=cb.getBoundingClientRect();git((e.clientX-r.left)/r.width*EG.sure)};
+ cb.onpointerdown=function(e){cb.setPointerCapture(e.pointerId);ck(e)};
+ cb.onkeydown=function(e){var d={ArrowRight:10,ArrowLeft:-10}[e.key];if(d){git(V.currentTime+d);e.preventDefault()}};
+ V.onplay=V.onpause=ciz;V.onwaiting=function(){ms("Yükleniyor…")};V.onplaying=function(){ms("")};
+ V.onerror=function(){ms("Video yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.")};
+ V.onratechange=function(){if(V.playbackRate!==1)V.playbackRate=1};
+ V.onseeking=function(){if(V.currentTime>sinir()+1.5)V.currentTime=sinir();son=V.currentTime};
+ V.ontimeupdate=izle;V.onended=function(){if(!egitici&&D.max>=EG.sure-3)bitti();else if(egitici)ms("Video bitti.")};
+ ciz();
+}
+function git(t){if(!V)return;t=Math.max(0,Math.min(EG.sure-1,t));if(t>sinir()+.5){t=sinir();ms("Önce bu kısmı izlemen gerekiyor.")}else ms("");V.currentTime=t;son=t;ciz()}
+function izle(){
+ if(!V)return;var t=V.currentTime,f=t-son;
+ if(!V.paused&&!V.seeking&&f>0&&f<2){if(!egitici){D.izlenen+=f;if(t>D.max)D.max=t}
+  for(var i=0;i<EG.ara.length;i++){var a=EG.ara[i];if(son<a.t&&t>=a.t&&(egitici||!D.ara[i])){V.pause();son=t;yaz();soru(i);ciz();return}}
+  if(Math.floor(t/5)!==Math.floor(son/5))yaz()}
+ son=t;ciz()}
+function altYaz(){var t=V.currentTime,c=altAcik&&ALT.filter(function(x){return t>=x[0]&&t<x[1]+.4})[0];g("alt").textContent=c?c[2]:""}
+function ms(m){var x=g("ms");if(x)x.textContent=m}
+function ciz(){if(!V||!g("si"))return;var t=V.currentTime,p=V.paused;g("si").style.width=t/EG.sure*100+"%";g("iz").style.width=sinir()/EG.sure*100+"%";g("sa").textContent=mm(t)+" / "+mm(EG.sure);
+ g("cb").setAttribute("aria-valuenow",Math.floor(t));g("cb").setAttribute("aria-valuetext",mm(t));
+ g("orta").style.display=p?"":"none";g("oy").textContent=p?"▶ Oynat":"⏸ Durdur";altYaz();
+ var et=0;EG.bolum.forEach(function(b,i){if(t>=b[0]-.05)et=i});K.querySelectorAll("[data-b]").forEach(function(b){var i=+b.dataset.b,k=EG.bolum[i][0]>sinir(),bi=!egitici&&D.max>=((EG.bolum[i+1]||[EG.sure-2])[0]);b.disabled=k;b.className=i===et?"et":"";var y=(k?"🔒 ":bi?"✓ ":"")+EG.bolum[i][1];if(b.textContent!==y)b.textContent=y})}
+document.addEventListener("visibilitychange",function(){if(document.hidden&&V&&!V.paused&&!egitici){V.pause();ms("Ekrandan ayrıldığın için video durdu.")}});
+window.addEventListener("pagehide",function(){if(V)yaz()});
+function soru(i){var a=EG.ara[i];if(document.fullscreenElement)document.exitFullscreen().catch(function(){});
+ SO.style.display="block";SO.innerHTML='<div class="kt"><p class="k">'+(egitici?"Birlikte tartışalım":"Ara soru")+' · '+(i+1)+' / '+EG.ara.length+'</p><h2>'+E(a.s)+'</h2>'+a.c.map(function(c,j){return'<button class="sec" data-s="'+j+'">'+E(c)+'</button>'}).join("")+'<div id="sn" role="status"></div></div>';
+ SO.querySelector(".sec").focus();
+ SO.querySelectorAll(".sec").forEach(function(b){b.onclick=function(){var j=+b.dataset.s,dg=j===a.d;if(!egitici&&!D.ara[i])D.ara[i]={ilk:j,dogru:dg};
+  b.classList.add(dg?"d":"y");if(!dg){b.disabled=true;g("sn").innerHTML='<p><b>Doğru değil.</b> Bir daha dene.</p>';return}
+  SO.querySelectorAll(".sec").forEach(function(x){x.disabled=true});yaz();g("sn").innerHTML='<p><b>Doğru.</b> '+E(a.a)+'</p><button class="p" id="dv">Devam et</button>';g("dv").focus();
+  g("dv").onclick=function(){SO.style.display="none";SO.innerHTML="";V.play().catch(function(){})}}})}
+function bitti(){D.max=EG.sure;yaz();V=null;if(document.fullscreenElement)document.exitFullscreen().catch(function(){});test()}
+function test(){var i=0,cv=[];V=null;K.className="dar";
+ (function goster(){var q=EG.son[i];K.innerHTML='<h1>Son test</h1><p class="k">Soru '+(i+1)+' / '+EG.son.length+'</p><div class="kt"><h2>'+E(q.s)+'</h2>'+q.c.map(function(c,j){return'<button class="sec" data-s="'+j+'">'+E(c)+'</button>'}).join("")+'</div>';window.scrollTo(0,0);
+  K.querySelectorAll(".sec").forEach(function(b){b.onclick=function(){cv.push(+b.dataset.s);i++;if(i<EG.son.length)goster();else sonuc(cv)}})})()}
+function sonuc(cv){var d=cv.filter(function(c,i){return c===EG.son[i].d}).length,p=Math.round(d/EG.son.length*100),ok=p>=EG.gecme,ar=EG.ara.filter(function(_,i){return D.ara[i]&&D.ara[i].dogru}).length;
+ var ya=EG.son.map(function(q,i){return cv[i]===q.d?"":'<p><b>'+E(q.s)+'</b><br>Doğrusu: '+E(q.c[q.d])+'. '+E(q.a)+'</p>'}).join("");
+ K.innerHTML='<h1>'+(ok?"Tebrikler, geçtin":"Geçme notuna ulaşamadın")+'</h1><div class="kt"><h2>Özel eğitim katılım özeti (örnek)</h2><table class="tb"><tr><td>Ad soyad</td><td>'+E(D.ad)+'</td></tr><tr><td>Eğitim</td><td>'+E(EG.ad)+'</td></tr><tr><td>Tür</td><td>İlave eğitim, asgari sürenin dışında</td></tr><tr><td>Tarih</td><td>'+new Date().toLocaleDateString("tr-TR")+'</td></tr><tr><td>Ekran başında geçen süre</td><td>'+Math.round(D.izlenen/60)+' dk</td></tr><tr><td>Ara sorular (ilk cevap)</td><td>'+ar+' / '+EG.ara.length+'</td></tr><tr><td>Test puanı</td><td>'+p+'</td></tr><tr><td>Sonuç</td><td>'+(ok?"Başarılı":"Tekrar gerekli")+'</td></tr></table><p class="k">Deneme çıktısıdır, resmî belge değildir.</p></div>'+(ya?'<div class="kt yz"><h2>Yanlış cevaplar</h2>'+ya+'</div>':'')+'<div class="dg yz">'+(ok?'':'<button class="p" id="tk">Testi yeniden çöz</button>')+'<button id="yd">Yazdır</button><button id="bs">Başa dön</button></div>';window.scrollTo(0,0);
+ if(g("tk"))g("tk").onclick=test;g("yd").onclick=function(){window.print()};g("bs").onclick=function(){D=oku();giris()}}
+})();
+</script></body></html>
