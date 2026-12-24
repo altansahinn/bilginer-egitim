@@ -1,2 +1,4 @@
 v4 paketi: yalnız paket.json içerir. 1a–3ı konuları egitim_paketi/v3 (ses) ve v2 (slayt) klasörlerinden, 4a–4j konuları egitim_paketi/io klasöründen okunur.
 Program v6.169 ve üstü gerekir. Programda paket adresi: https://altansahinn.github.io/bilginer-egitim/egitim_paketi/v4
+
+4yc-4yf: video konular (io/VST, VK1, VK2, VK3). izle.html, paket.json kaydindaki "video" alanini yerlesik oynaticida acar; program icin tek slaytlik video.html vardir.

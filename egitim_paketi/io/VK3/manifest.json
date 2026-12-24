@@ -1,0 +1,19 @@
+{
+ "kod": "VK3",
+ "ad": "Kaynak işlerinde güvenlik 3: Gazaltı, argon ve kapalı alan (video)",
+ "bazDk": 15,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 901,
+ "yerTutucular": [],
+ "slaytlar": [
+  {
+   "id": "video",
+   "dosya": "video.html",
+   "tip": "icerik",
+   "sn": 901,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Ahmet"
+}

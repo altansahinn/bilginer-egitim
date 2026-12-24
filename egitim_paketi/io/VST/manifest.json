@@ -1,0 +1,19 @@
+{
+ "kod": "VST",
+ "ad": "Elde spiral taşlama ve kesme (video)",
+ "bazDk": 20,
+ "egitici": "İGU",
+ "baslik": 4,
+ "slaytToplamSn": 1201,
+ "yerTutucular": [],
+ "slaytlar": [
+  {
+   "id": "video",
+   "dosya": "video.html",
+   "tip": "icerik",
+   "sn": 1201,
+   "cekirdek": true
+  }
+ ],
+ "anlatici": "Ahmet"
+}
