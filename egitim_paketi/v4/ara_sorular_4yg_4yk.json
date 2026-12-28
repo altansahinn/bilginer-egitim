@@ -1,0 +1,124 @@
+{
+ "sorular": [
+  {
+   "kod": "4yg",
+   "soru": "Oturarak kullandığın forklift yana devrilmeye başladı. Ne yaparsın?",
+   "secenekler": [
+    {
+     "id": "A",
+     "metin": "Hemen dışarı atlarım"
+    },
+    {
+     "id": "B",
+     "metin": "İçeride kalır, direksiyona sıkıca tutunur, devrilme yönünün tersine eğilirim"
+    },
+    {
+     "id": "C",
+     "metin": "Kemerimi çözüp ayağa kalkarım"
+    },
+    {
+     "id": "D",
+     "metin": "Çatalı yukarı kaldırırım"
+    }
+   ],
+   "dogru": "B",
+   "aciklama": "Atlayan operatör üst korumanın altında kalabilir. Emniyet kemeri takılı, içeride ve tutunmuş hâlde kalmak en güvenlisidir."
+  },
+  {
+   "kod": "4yh",
+   "soru": "Yükü yerden biraz kaldırdın ve yük bir tarafa eğildi. Ne yaparsın?",
+   "secenekler": [
+    {
+     "id": "A",
+     "metin": "Arkadaşım bastırırken taşırım"
+    },
+    {
+     "id": "B",
+     "metin": "Hızlıca hedefe götürürüm"
+    },
+    {
+     "id": "C",
+     "metin": "Yükü yere indirir, sapanı yeniden ayarlarım"
+    },
+    {
+     "id": "D",
+     "metin": "Elimle tutup düzeltirim"
+    }
+   ],
+   "dogru": "C",
+   "aciklama": "Deneme kaldırması bunun içindir. Dengesiz yük yere indirilir, sapan yeniden bağlanır; yük elle ya da insanla dengelenmez."
+  },
+  {
+   "kod": "4yi",
+   "soru": "Preste parça sıkıştı. İlk iş nedir?",
+   "secenekler": [
+    {
+     "id": "A",
+     "metin": "Presi durdurup enerjiyi kesmek ve kilitlemek"
+    },
+    {
+     "id": "B",
+     "metin": "Parçayı elle hızlıca çekmek"
+    },
+    {
+     "id": "C",
+     "metin": "Pedala bir kez daha basmak"
+    },
+    {
+     "id": "D",
+     "metin": "Koruyucuyu söküp içeri uzanmak"
+    }
+   ],
+   "dogru": "A",
+   "aciklama": "Pres açıkken kalıba uzanılmaz. Önce pres durdurulur, enerji kesilip kilitlenir, kalıp takozla desteklenir; parça aletle alınır."
+  },
+  {
+   "kod": "4yj",
+   "soru": "Sabah iskelede bir korkuluğun olmadığını gördün. Ne yaparsın?",
+   "secenekler": [
+    {
+     "id": "A",
+     "metin": "Dikkatli çalışırım"
+    },
+    {
+     "id": "B",
+     "metin": "Yerine ip gererim"
+    },
+    {
+     "id": "C",
+     "metin": "Öğleden sonra söylerim"
+    },
+    {
+     "id": "D",
+     "metin": "Çıkmam, girişi kapattırır ve sorumluya bildiririm"
+    }
+   ],
+   "dogru": "D",
+   "aciklama": "Bir parçası eksik iskele kullanılmaz. Eksiği yalnızca iskele ekibi tamamlar."
+  },
+  {
+   "kod": "4yk",
+   "soru": "İş bitti, giysin toz içinde. Nasıl temizlersin?",
+   "secenekler": [
+    {
+     "id": "A",
+     "metin": "Hava tabancasını kısarak"
+    },
+    {
+     "id": "B",
+     "metin": "Vakumlu süpürgeyle"
+    },
+    {
+     "id": "C",
+     "metin": "Arkadaşıma hava tutturarak"
+    },
+    {
+     "id": "D",
+     "metin": "Yalnızca sırtıma hava tutarak"
+    }
+   ],
+   "dogru": "B",
+   "aciklama": "Basınçlı hava hiçbir ayarda insana tutulmaz; deriden ya da vücut boşluklarından girip ölüme yol açabilir."
+  }
+ ]
+}

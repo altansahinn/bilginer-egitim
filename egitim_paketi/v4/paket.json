@@ -734,6 +734,66 @@
    "slaytToplamSn": 901,
    "anlatici": "Ahmet",
    "video": "video.mp4"
+  },
+  {
+   "kod": "4yg",
+   "klasor": "O26",
+   "dizin": "io",
+   "ad": "Forklift operatörü: güvenli kullanım",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 30,
+   "slaytToplamSn": 897,
+   "anlatici": "Ahmet"
+  },
+  {
+   "kod": "4yh",
+   "klasor": "O27",
+   "dizin": "io",
+   "ad": "Vinç, sapan ve yük kaldırma",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 30,
+   "slaytToplamSn": 883,
+   "anlatici": "Ahmet"
+  },
+  {
+   "kod": "4yi",
+   "klasor": "O28",
+   "dizin": "io",
+   "ad": "Pres ve makinede el sıkışması",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 29,
+   "slaytToplamSn": 864,
+   "anlatici": "Ahmet"
+  },
+  {
+   "kod": "4yj",
+   "klasor": "O29",
+   "dizin": "io",
+   "ad": "İskelede çalışma",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 30,
+   "slaytToplamSn": 870,
+   "anlatici": "Ahmet"
+  },
+  {
+   "kod": "4yk",
+   "klasor": "O30",
+   "dizin": "io",
+   "ad": "Kompresör ve basınçlı hava",
+   "bazDk": 15,
+   "egitici": "İGU",
+   "baslik": 4,
+   "slaytSayisi": 30,
+   "slaytToplamSn": 868,
+   "anlatici": "Ahmet"
   }
  ]
 }
