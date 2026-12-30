@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mutlu yıllar | Bilginer Danışmanlık</title><meta name="robots" content="noindex">
+<meta name="description" content="Size küçük bir teşekkür videomuz var.">
+<meta property="og:title" content="Mutlu yıllar | Bilginer Danışmanlık"><meta property="og:description" content="Size küçük bir teşekkür videomuz var.">
+<meta property="og:image" content="https://altansahinn.github.io/bilginer-egitim/yeni-yil/kapak.jpg"><meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:#12284C;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px;min-height:100vh;min-height:100dvh}
+#k{position:relative;height:calc(100vh - 76px);height:calc(100dvh - 76px);max-width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#FBF1DF}
+@media (max-aspect-ratio:9/17){#k{height:auto;width:100%}}
+video{width:100%;height:100%;display:block;object-fit:contain}
+#o{position:absolute;inset:0;width:100%;border:0;background:rgba(18,40,76,.35);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;font:700 20px/1.3 inherit;font-family:inherit}
+#o[hidden]{display:none}#o i{width:104px;height:104px;border-radius:50%;background:#D9241C;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#o:focus-visible i{outline:4px solid #FBD23C}#o span{background:#12284C;padding:8px 18px;border-radius:99px}
+p{margin:0;font-size:15px;text-align:center;opacity:.9}
+</style></head><body>
+<div id="k"><video id="v" src="video.mp4" poster="afis.jpg" playsinline preload="auto" controls></video>
+<button id="o" type="button" hidden aria-label="Videoyu sesli oynat"><i><svg width="46" height="46" viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8z"/></svg></i><span>Sesli izlemek için dokunun</span></button></div>
+<p>Bilginer Danışmanlık ailesi</p>
+<script>
+var v=document.getElementById('v'),o=document.getElementById('o');
+function dene(){var p=v.play();if(p)p.then(function(){o.hidden=true},function(){o.hidden=false})}
+o.onclick=function(){v.muted=false;dene()};v.onplay=function(){o.hidden=true};v.onended=function(){v.currentTime=0;o.hidden=false};dene();
+</script></body></html>
